@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ryan 的雙語自我介紹網站，分享高中生活、程式、數學與社群連結。"
+    />
+    <meta name="theme-color" content="#10151f" />
+    <title>Ryan | 自我介紹</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Ryan home">
+        <span class="brand-mark">R</span>
+        <span>Ryan</span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#about" data-i18n="nav.about">關於</a>
+        <a href="#interests" data-i18n="nav.interests">興趣</a>
+        <a href="#connect" data-i18n="nav.connect">連結</a>
+      </nav>
+      <button class="language-toggle" type="button" id="languageToggle" aria-label="Switch language">
+        EN
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/hero-study.png" alt="" />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">15 歲高中生 / 程式與數學探索中</p>
+          <h1 id="hero-title" data-i18n="hero.title">嗨，我是 Ryan。</h1>
+          <p class="hero-copy" data-i18n="hero.copy">
+            我喜歡把問題拆開、寫成程式，再用數學把想法變清楚。這裡是我的自我介紹、學習方向和社群連結。
+          </p>
+          <div class="hero-actions" aria-label="Social links">
+            <a class="button primary" href="https://github.com/ryan112243" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+            <a class="button" href="https://x.com/C17S0223367" target="_blank" rel="noreferrer">
+              X
+            </a>
+            <a class="button" href="https://t.me/ryan48698741" target="_blank" rel="noreferrer">
+              Telegram
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="Quick profile">
+        <div class="intro-item">
+          <span data-i18n="quick.role">身份</span>
+          <strong data-i18n="quick.roleValue">高中生</strong>
+        </div>
+        <div class="intro-item">
+          <span data-i18n="quick.age">年齡</span>
+          <strong data-i18n="quick.ageValue">15 歲</strong>
+        </div>
+        <div class="intro-item">
+          <span data-i18n="quick.focus">目前關注</span>
+          <strong data-i18n="quick.focusValue">程式 / 數學</strong>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="about.eyebrow">About me</p>
+          <h2 data-i18n="about.title">關於我</h2>
+        </div>
+        <div class="text-panel">
+          <p data-i18n="about.body">
+            我是 Ryan，目前 15 歲，是一名高中生。平常喜歡寫程式、研究數學，也喜歡用自己的方式理解抽象問題。對我來說，程式像是把想法變成可以運作的東西，數學則像是讓思考更精準的工具。
+          </p>
+          <p data-i18n="about.body2">
+            這個網站會用來整理我的個人介紹、學習紀錄和未來作品。之後如果有專案、競賽或筆記，也可以慢慢放上來。
+          </p>
+        </div>
+      </section>
+
+      <section class="section split" id="interests">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="interests.eyebrow">Interests</p>
+          <h2 data-i18n="interests.title">我正在探索的事</h2>
+        </div>
+        <div class="interest-grid">
+          <article class="interest-card">
+            <span class="card-number">01</span>
+            <h3 data-i18n="interests.codeTitle">寫程式</h3>
+            <p data-i18n="interests.codeBody">
+              練習把想法做成網站、工具或小作品，享受從錯誤訊息一路修到成功的過程。
+            </p>
+          </article>
+          <article class="interest-card">
+            <span class="card-number">02</span>
+            <h3 data-i18n="interests.mathTitle">數學</h3>
+            <p data-i18n="interests.mathBody">
+              喜歡推理、公式、結構和解題，也想把數學能力用在程式與演算法上。
+            </p>
+          </article>
+          <article class="interest-card">
+            <span class="card-number">03</span>
+            <h3 data-i18n="interests.nextTitle">下一步</h3>
+            <p data-i18n="interests.nextBody">
+              持續累積 GitHub 作品、學習更多技術，讓每個專案都比上一個更完整。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section connect" id="connect">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="connect.eyebrow">Connect</p>
+          <h2 data-i18n="connect.title">找到我</h2>
+        </div>
+        <div class="link-list">
+          <a class="social-row" href="https://github.com/ryan112243" target="_blank" rel="noreferrer">
+            <span>GitHub</span>
+            <strong>ryan112243</strong>
+          </a>
+          <a class="social-row" href="https://x.com/C17S0223367" target="_blank" rel="noreferrer">
+            <span>X</span>
+            <strong>@C17S0223367</strong>
+          </a>
+          <a class="social-row" href="https://t.me/ryan48698741" target="_blank" rel="noreferrer">
+            <span>Telegram</span>
+            <strong>@ryan48698741</strong>
+          </a>
+          <button class="social-row copy-row" type="button" id="copyDiscord">
+            <span>Discord</span>
+            <strong>@ryan_28032</strong>
+          </button>
+        </div>
+        <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footer.text">Built with HTML, CSS and JavaScript.</span>
+      <a href="#top" data-i18n="footer.back">回到上方</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
