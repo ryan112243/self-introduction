@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ryan-personal-site
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    autoDeployTrigger: commit
