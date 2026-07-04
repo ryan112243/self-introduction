@@ -29,9 +29,11 @@ const translations = {
     "interests.nextBody": "持續累積 GitHub 作品、學習更多技術，讓每個專案都比上一個更完整。",
     "connect.eyebrow": "Connect",
     "connect.title": "找到我",
+    "connect.wallet": "錢包地址",
     "footer.text": "Built with HTML, CSS and JavaScript.",
     "footer.back": "回到上方",
-    copied: "已複製 Discord：@ryan_28032"
+    copiedDiscord: "已複製 Discord：@ryan_28032",
+    copiedWallet: "已複製錢包地址"
   },
   en: {
     "nav.about": "About",
@@ -66,14 +68,17 @@ const translations = {
       "I am continuing to grow my GitHub projects, learn more technologies, and make every project more complete than the last.",
     "connect.eyebrow": "Connect",
     "connect.title": "Find Me",
+    "connect.wallet": "Wallet",
     "footer.text": "Built with HTML, CSS and JavaScript.",
     "footer.back": "Back to top",
-    copied: "Discord copied: @ryan_28032"
+    copiedDiscord: "Discord copied: @ryan_28032",
+    copiedWallet: "Wallet address copied"
   }
 };
 
 const languageToggle = document.querySelector("#languageToggle");
 const copyDiscord = document.querySelector("#copyDiscord");
+const copyWallet = document.querySelector("#copyWallet");
 const copyStatus = document.querySelector("#copyStatus");
 let currentLanguage = localStorage.getItem("language") || "zh";
 
@@ -93,12 +98,10 @@ languageToggle.addEventListener("click", () => {
   copyStatus.textContent = "";
 });
 
-copyDiscord.addEventListener("click", async () => {
-  const handle = "@ryan_28032";
-
+async function copyText(text, successKey) {
   const copyWithFallback = () => {
     const textarea = document.createElement("textarea");
-    textarea.value = handle;
+    textarea.value = text;
     textarea.setAttribute("readonly", "");
     textarea.style.position = "fixed";
     textarea.style.left = "-9999px";
@@ -111,14 +114,22 @@ copyDiscord.addEventListener("click", async () => {
 
   try {
     if (navigator.clipboard?.writeText) {
-      await navigator.clipboard.writeText(handle);
+      await navigator.clipboard.writeText(text);
     } else if (!copyWithFallback()) {
       throw new Error("Copy fallback failed");
     }
-    copyStatus.textContent = translations[currentLanguage].copied;
+    copyStatus.textContent = translations[currentLanguage][successKey];
   } catch {
-    copyStatus.textContent = copyWithFallback() ? translations[currentLanguage].copied : handle;
+    copyStatus.textContent = copyWithFallback() ? translations[currentLanguage][successKey] : text;
   }
+}
+
+copyDiscord.addEventListener("click", () => {
+  copyText("@ryan_28032", "copiedDiscord");
+});
+
+copyWallet.addEventListener("click", () => {
+  copyText("0x3838b104FB3C6169d45404109a10541658b0D789", "copiedWallet");
 });
 
 applyLanguage(currentLanguage);
